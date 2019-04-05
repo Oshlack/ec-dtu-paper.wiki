@@ -297,7 +297,7 @@ dxd <- estimateDispersions(dxd, BPPARAM=BPPARAM)
 plotDispEsts(dxd)
 ```
 
-
+[[https://github.com/Oshlack/ec-dtu-paper/blob/dev/vignette_example_plots/dispersion_plot.png|alt=dispersion plot]]
 
 Each point shows the dispersion estimate for each feature. The red line shows the fitted mean-dispersion trend. The blue dots show the adjusted dispersion estimates, shrunken towards the fitted trend. Note that we are using a toy, sparse dataset, and your 'real' data will have many more points.
 
@@ -325,6 +325,8 @@ This shows the number of significant equivalence classes. We can visualise this 
 ```
 DEXSeq::plotMA(dxr)
 ```
+
+[[https://github.com/Oshlack/ec-dtu-paper/blob/dev/vignette_example_plots/MA_plot.png|alt=MA plot]]
 
 The red points show significantly differentially expressed ECs.
 
@@ -355,6 +357,8 @@ head(results)
 
 Finally, we can visualise differential EC usage for a given gene by using the `plot_ec_usage` function which can be obtained from [here](https://github.com/Oshlack/ec-dtu-paper/blob/master/R/plotting.R).
 
+[[https://github.com/Oshlack/ec-dtu-paper/blob/dev/vignette_example_plots/DECU_plot.png|alt=DECU plot]]
+
 ```
 lookup <- distinct(ecm[,c('gene_id', 'transcript', 'ec_names')])
 lookup$id <- paste(lookup$gene_id, lookup$ec_names, sep=':')
@@ -362,6 +366,8 @@ lookup$id <- paste(lookup$gene_id, lookup$ec_names, sep=':')
 source('https://raw.githubusercontent.com/Oshlack/ec-dtu-paper/dev/R/plotting.R')
 plot_ec_usage(dxr, 'FBgn0003435', lookup, ec_col = 'featureID', conds = c('c1', 'c2'))
 ```
+
+
 
 ## 7 References
 
