@@ -125,7 +125,7 @@ for i in 1 2 4 5; do
 done
 ```
 
-The `--dumpEq` parameter is necessary in order to obtain equivalence class output.
+The `--dumpEq` parameter is necessary in order to obtain equivalence class output. **NOTE:** if you are running later versions of Salmon (0.12 or later), you must use the `--hardFilter` flag if you use the `--validateMappings` flag, otherwise ECs will not be uniquely defined by their transcript memberships (which is required for our method).
 
 ### 4.1 Building the counts matrix
 
