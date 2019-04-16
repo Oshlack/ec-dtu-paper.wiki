@@ -31,6 +31,8 @@ Install the following:
 
 Using [Anaconda](https://www.anaconda.com/distribution/#download-section) is recommended as this will install Python with both Numpy and Pandas.
 
+*NOTE*: Using [Python 3+](https://www.python.org/download/releases/3.0/) is highly recommended for running the `create_salmon_ec_count_matrix.py` script. Running the script using Python 2 may result in significantly higher compute times.
+
 Load _R_ and install the following packages:
 
 ```
