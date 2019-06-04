@@ -82,6 +82,7 @@ To run the pipeline on our toy data, first create create a parameters file. Let'
 -p group=Dm.4,Dm.5
 -p fastqFormat=%_sample_%_subsampled_*.fq.gz
 -p cores=8
+-p time=time
 ```
 
 Run the pipeline as follows (note that the file paths are relative to your working directory):
