@@ -81,6 +81,7 @@ To run the pipeline on our toy data, first create create a parameters file. Let'
 -p sample_regex=Dm
 -p group=Dm.4,Dm.5
 -p fastqFormat=%_sample_%_subsampled_*.fq.gz
+-p cores=8
 ```
 
 Run the pipeline as follows (note that the file paths are relative to your working directory):
